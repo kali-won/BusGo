@@ -1,0 +1,973 @@
+
+* {
+  box-sizing: border-box;
+}
+/*home */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #3d2303;
+  color: #39251d;
+}
+
+header {
+  background: #c94f16;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+header h2 {
+  margin: 0;
+  font-size: 21px;
+}
+
+header p {
+  margin: 3px 0 0;
+  font-size: 13px;
+}
+
+.hero-text {
+  background: none !important;
+  background-image: none !important;
+  color: #39251d;
+  text-align: center;
+  padding: 20px 10px;
+  margin-bottom: 15px;
+  border: none;
+  box-shadow: none;
+  border-radius: 0;
+}
+
+.hero-text h2 {
+  font-size: 28px;
+  font-weight: 800;
+  color: #c94f16;
+  margin-bottom: 10px;
+  text-shadow: none;
+}
+
+.hero-text p {
+  font-size: 16px;
+  color: #39251d;
+  text-shadow: none;
+}
+
+
+main {
+  width: 90%;
+  max-width: 480px;
+  margin: 30px auto;
+}
+
+.welcome {
+  background: transparent;
+  color: #39251d;
+  text-align: center;
+  padding: 20px 12px;
+  border-radius: 0;
+  margin-bottom: 15px;
+}
+
+
+
+.welcome h2 {
+  margin: 0 0 10px;
+  font-size: 21px;
+}
+
+.welcome p {
+  margin: 0;
+}
+
+.booking {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px #00000010;
+  display: block;
+  position: relative;
+  width: 100%;
+  max-width: 480px;
+  margin: 20px auto;
+  padding: 22px;
+  background: white;
+  border-radius: 16px;
+  box-sizing: border-box;
+  z-index: 1;
+}
+
+.booking h2 {
+  margin-top: 0;
+  text-align: center;
+  display: block;
+  visibility: visible;
+  color: #c94f16;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin: 18px 0 8px;
+  font-weight: bold;
+  text-align: left;
+}
+
+input {
+  display: block;
+  width: 100%;
+  padding: 13px;
+  background: #fffaf5;
+  color: #39251d;
+  border: 1px solid #e3d6ca;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+button {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  margin-top: 25px;
+  background: #c94f16;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #a83d10;
+}
+
+/* Available Buses Page */
+
+.buses-page main {
+  max-width: 550px;
+  margin: 30px auto;
+  padding: 15px;
+}
+
+.route-info {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.bus-card {
+  background: white;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #00000010;
+}
+
+.bus-card h3 {
+  color: #c94f16;
+  margin-top: 0;
+}
+
+.bus-card p {
+  margin: 10px 0;
+}
+
+.bus-card button {
+  margin-top: 10px;
+}
+
+.back-link {
+  display: inline-block;
+  margin: 15px 0;
+  color: #c94f16;
+  text-decoration: none;
+  font-weight: bold;
+}
+.calendar-button {
+  background: transparent;
+  color: inherit;
+  border: none;
+  padding: 0;
+  min-height: auto;
+  cursor: pointer;
+}
+/* Booking Page */
+
+.booking-page main {
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 15px;
+}
+
+.selected-bus {
+  background: #d85b20;
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.selected-bus h2 {
+  margin-top: 0;
+}
+
+.booking-form {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px #00000010;
+}
+
+.booking-form h2 {
+  margin-top: 0;
+}
+
+.booking-form h3 {
+  margin-top: 25px;
+}
+
+.booking-form input:not([type="radio"]):not([type="checkbox"]) {
+  width: 100%;
+}
+
+.booking-form .choice {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: normal;
+  margin: 12px 0;
+}
+
+.booking-form .choice input {
+  width: auto;
+  accent-color: #c94f16;
+}
+
+.dialog-background {
+  position: fixed;
+  inset: 0;
+  background: #00000080;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.dialog-box {
+  background: white;
+  width: 100%;
+  max-width: 350px;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px #00000030;
+}
+
+.dialog-box h2 {
+  color: #c94f16;
+}
+
+.dialog-box .cancel-button {
+  background: #777;
+  margin-top: 10px;
+}
+
+.booking-form .back-link {
+  display: block;
+  margin-top: 20px;
+  color: #c94f16;
+  text-decoration: none;
+}
+/* My Tickets Page */
+
+.tickets-page main {
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 15px;
+}
+
+.ticket-card {
+  background: white;
+  padding: 25px;
+  margin: 20px 0;
+  border-radius: 15px;
+  border: 2px dashed #d85b20;
+  box-shadow: 0 4px 15px #00000010;
+}
+
+.ticket-card h3 {
+  color: #c94f16;
+  margin-top: 0;
+}
+
+.ticket-card p {
+  margin: 14px 0;
+}
+
+.confirmed {
+  color: green;
+  font-weight: bold;
+  text-align: center;
+  font-size: 18px;
+}
+
+
+/* Profile Page */
+
+.profile-page main {
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 15px;
+}
+
+.profile-card,
+.settings-card {
+  background: white;
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px #00000010;
+}
+
+.profile-icon {
+  width: 75px;
+  height: 75px;
+  background: #fce5d8;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 35px;
+  margin: auto;
+}
+
+.profile-card h2,
+.profile-card > p {
+  text-align: center;
+}
+
+.profile-card h2,
+.settings-card h3 {
+  color: #c94f16;
+}
+
+.profile-card label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.profile-card input:not([type="checkbox"]) {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  margin-top: 7px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.setting-option {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.setting-option button {
+  padding: 8px 15px;
+}
+
+.home-button {
+  width: 100%;
+  margin-bottom: 25px;
+}
+
+/* Cute Bottom Navigation */
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 75px;
+  background: #FBF6EF;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  box-shadow: 0 -3px 15px #00000012;
+  border-radius: 20px 20px 0 0;
+  z-index: 1000;
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  text-decoration: none;
+  color: #8A7568;
+  font-size: 12px;
+  font-weight: 500;
+  flex: 1;
+  height: 100%;
+  transition: 0.2s;
+}
+
+.nav-icon {
+  font-size: 23px;
+}
+
+.nav-item.active {
+  color: #D85B20;
+  font-weight: bold;
+}
+
+.nav-item.active .nav-icon {
+  transform: translateY(-3px);
+}
+
+body {
+  padding-bottom: 85px;
+}
+/*lucide-react*/
+.input-icon {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 55px;
+  background: #fff;
+  border: 1px solid #eadfd5;
+  border-radius: 12px;
+  padding: 0 14px;
+  gap: 12px;
+  color: #D85B20;
+  box-sizing: border-box;
+}
+
+.input-icon select {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  height: 53px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #23302F;
+  font-size: 16px;
+  cursor: pointer;
+  appearance: auto;
+}
+
+/* Mobile App Layout */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+  width: 100%;
+}
+
+body {
+  background: #FBF6EF;
+  font-family: Arial, sans-serif;
+}
+
+.app,
+.buses-page,
+.booking-page,
+.tickets-page,
+.profile-page {
+  width: 100%;
+  min-height: 100vh;
+  padding-bottom: 90px;
+}
+
+.app main,
+.buses-page main,
+.booking-page main,
+.tickets-page main,
+.profile-page main {
+  width: 100%;
+  max-width: 480px;
+  margin: 20px auto;
+  padding: 15px;
+}
+
+/* Mobile-friendly buttons */
+
+button {
+  min-height: 45px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* Small phone screens */
+
+@media (max-width: 600px) {
+  header {
+    padding: 18px 15px;
+  }
+
+  .booking,
+  .booking-form,
+  .profile-card,
+  .settings-card,
+  .ticket-card,
+  .bus-card {
+    width: 100%;
+  }
+
+  .bottom-nav {
+    height: 70px;
+  }
+
+  input {
+    font-size: 16px;
+  }
+}
+
+/* Desktop preview: show app like a phone */
+
+@media (min-width: 601px) {
+  #root {
+    max-width: 480px;
+    min-height: 100vh;
+    margin: 0 auto;
+    background: #FBF6EF;
+    box-shadow: 0 0 25px #00000012;
+  }
+
+  .bottom-nav {
+    left: 50%;
+    transform: translateX(-50%);
+    max-width: 480px;
+  }
+}
+
+
+/* Searchable City Dropdown */
+
+.city-select {
+  flex: 1;
+  min-width: 0;
+  color: #23302F;
+  font-size: 14px;
+}
+
+.city__control {
+  border: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  min-height: 42px !important;
+  cursor: pointer !important;
+}
+
+.city__value-container {
+  padding-left: 4px !important;
+}
+
+.city__indicator-separator {
+  display: none;
+}
+
+.city__menu {
+  z-index: 2000 !important;
+  border-radius: 12px !important;
+  overflow: hidden;
+}
+
+.city__option {
+  padding: 12px !important;
+  cursor: pointer !important;
+}
+
+.city__option--is-selected {
+  background: #D85B20 !important;
+}
+
+.city__option--is-focused {
+  background: #FCE5D8 !important;
+  color: #23302F !important;
+}
+
+
+/* Travel Date Picker */
+
+.date-field {
+  cursor: pointer;
+}
+
+.date-field input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 13px 0;
+  font-size: 15px;
+  color: #23302F;
+  cursor: pointer;
+}
+
+.date-field input::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  opacity: 0.8;
+  width: 22px;
+  height: 22px;
+}
+
+/* Options Menu - top right */
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  width: 100%;
+  padding: 18px 20px;
+  box-sizing: border-box;
+}
+
+.options-menu {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+  z-index: 2000;
+}
+
+.menu-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 45px;
+  height: 45px;
+  min-height: 45px;
+  margin: 0;
+  padding: 0;
+  background: #D85B20;
+  color: white;
+  font-size: 22px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.menu-button:hover {
+  background: #a83d10;
+}
+
+.menu-dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  width: 180px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px #0002;
+  z-index: 3000;
+  overflow: hidden;
+}
+
+.menu-dropdown button {
+  display: block;
+  width: 100%;
+  min-height: 45px;
+  margin: 0;
+  padding: 12px;
+  background: white;
+  color: #23302F;
+  text-align: left;
+  border-radius: 0;
+}
+
+.menu-dropdown button:hover {
+  background: #FCE5D8;
+}
+
+/* Notification number on menu button */
+.options-menu {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.menu-button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.notification-badge {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background: #e32636;
+  color: white;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: 50%;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Notification popup */
+.notification-toast {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  z-index: 99999;
+  width: min(340px, calc(100% - 30px));
+  background: white;
+  color: #39251d;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.25);
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  animation: toastSlide 0.3s ease;
+}
+
+.toast-icon {
+  font-size: 24px;
+}
+
+.notification-toast p {
+  margin: 5px 0 0;
+  font-size: 14px;
+}
+
+.notification-toast button {
+  background: transparent;
+  color: #39251d;
+  border: none;
+  min-height: auto;
+  padding: 0;
+  font-size: 22px;
+  cursor: pointer;
+}
+.notification-bell {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@keyframes toastSlide {
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.menu-dropdown button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 12px;
+  margin: 0;
+  background: white;
+  color: #23302F;
+  text-align: left;
+  border-radius: 0;
+}
+
+.menu-dropdown .notification-badge {
+  position: static;
+  margin-left: auto;
+  background: #e32636;
+  color: white;
+  min-width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 12px;
+}
+
+/* BusGO Settings Page */
+
+.settings-page {
+  min-height: 100vh;
+  background: #f8f9fc;
+}
+
+.settings-header {
+  padding: 20px;
+  background: white;
+  text-align: center;
+}
+
+.settings-content {
+  max-width: 650px;
+  margin: 25px auto;
+  padding: 15px;
+}
+
+.settings-card {
+  background: white;
+  padding: 22px;
+  margin-bottom: 20px;
+  border-radius: 15px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.settings-card h3 {
+  color: #d85b20;
+  margin-bottom: 20px;
+}
+
+.settings-card p {
+  color: #777;
+  font-size: 14px;
+}
+
+.settings-page .setting-option {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.settings-page .setting-option:last-child {
+  border-bottom: none;
+}
+
+.settings-page .setting-option button {
+  background: #d85b20;
+  color: white;
+  border: none;
+  padding: 9px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.settings-page .home-button {
+  width: 100%;
+  padding: 13px;
+  background: #d85b20;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* BusGO Dark Theme */
+
+body.dark-theme {
+  background: #171923;
+  color: #f5f5f5;
+}
+
+body.dark-theme .app,
+body.dark-theme .buses-page,
+body.dark-theme .booking-page,
+body.dark-theme .tickets-page,
+body.dark-theme .profile-page,
+body.dark-theme .notifications-page,
+body.dark-theme .settings-page {
+  background: #171923;
+  color: #f5f5f5;
+}
+
+body.dark-theme header,
+body.dark-theme main,
+body.dark-theme .settings-card,
+body.dark-theme .profile-card,
+body.dark-theme .ticket-card,
+body.dark-theme .booking-form,
+body.dark-theme .selected-bus,
+body.dark-theme .dialog-box,
+body.dark-theme .notification-card,
+body.dark-theme .route-info,
+body.dark-theme .bus-card {
+  background: #252a38;
+  color: #f5f5f5;
+}
+
+body.dark-theme h1,
+body.dark-theme h2,
+body.dark-theme h3,
+body.dark-theme p,
+body.dark-theme label,
+body.dark-theme strong,
+body.dark-theme span {
+  color: inherit;
+}
+
+body.dark-theme input,
+body.dark-theme select,
+body.dark-theme textarea {
+  background: #303747;
+  color: white;
+  border-color: #50586b;
+}
+
+body.dark-theme input::placeholder {
+  color: #c0c5d0;
+}
+
+body.dark-theme .menu-dropdown {
+  background: #252a38;
+  color: white;
+}
+
+body.dark-theme .menu-dropdown button {
+  color: white;
+}
+
+.profile-icon {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 0 auto 15px;
+  border: 4px solid #D85B20;
+}
+
+.profile-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.busgo-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.busgo-logo img {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+}
+
+.busgo-logo h2 {
+  margin: 0;
+}
